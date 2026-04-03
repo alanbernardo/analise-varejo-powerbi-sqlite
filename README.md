@@ -63,3 +63,5 @@ Analisar o desempenho comercial do varejo, respondendo perguntas como:
 
 Projeto desenvolvido por ** Alan Bernardo**  
 Foco em Análise de Dados / Business Intelligence
+
+<img width="1301" height="729" alt="image" src="https://github.com/user-attachments/assets/ec971073-734b-43c2-9dec-fb2c73df7f56" />
